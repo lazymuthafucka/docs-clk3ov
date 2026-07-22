@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-r4bysv.antam89.site/sitemap.xml
